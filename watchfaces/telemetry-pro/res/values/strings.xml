@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telemetry Pro V2</string>
+    <string name="watch_face_name">Telemetry Pro V2</string>
+    <string name="config_title">表盘设置</string>
+</resources>

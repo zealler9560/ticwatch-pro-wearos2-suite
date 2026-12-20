@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BlueSteps</string>
+    <string name="watch_face_name">浅蓝步数</string>
+    <string name="watch_face_description">浅蓝底大字时间，步数直读传感器，心率与电量</string>
+</resources>

@@ -1,0 +1,25 @@
+# Build output
+build/
+**/build/
+**/build-manual/
+.cache/
+.gradle/
+local.properties
+
+# Signing material — never commit
+*.keystore
+*.jks
+*.pem
+*.key
+keystore.properties
+
+# Local release staging (APKs are published as GitHub Release assets)
+release-assets/
+*.apk
+*.idsig
+*.aab
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
